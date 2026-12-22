@@ -1,0 +1,8 @@
+stages:
+  validate:
+    cmd: python -m src.validate_data
+    deps:
+      - data/raw.csv
+      - src/validate_data.py
+    outs:
+      - data/validated.flag

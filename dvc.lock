@@ -1,0 +1,18 @@
+schema: '2.0'
+stages:
+  validate:
+    cmd: python -m src.validate_data
+    deps:
+    - path: data/raw.csv
+      hash: md5
+      md5: f9400dff0c5622ea7159892b96cbf9ad
+      size: 99704
+    - path: src/validate_data.py
+      hash: md5
+      md5: e6c63ffd96e66fe1558bc34581dbe19d
+      size: 1213
+    outs:
+    - path: data/validated.flag
+      hash: md5
+      md5: c9e825f4641cd3bec0ba01a0c2d67755
+      size: 9
