@@ -1,0 +1,38 @@
+artifact_path: /Users/mac/churn-projet/churn-mlops/mlruns/1/models/m-2bb8c467bf554046b6843e9d154fba84/artifacts
+flavors:
+  python_function:
+    env:
+      conda: conda.yaml
+      virtualenv: python_env.yaml
+    loader_module: mlflow.sklearn
+    model_path: model.skops
+    predict_fn: predict
+    python_version: 3.12.0
+  sklearn:
+    code: null
+    pickled_model: model.skops
+    serialization_format: skops
+    sklearn_version: 1.10.0
+    skops_trusted_types:
+    - numpy.dtype
+    - sklearn.tree._tree.Tree
+is_signature_from_type_hint: false
+mlflow_version: 3.19.0
+model_id: m-2bb8c467bf554046b6843e9d154fba84
+model_size_bytes: 4354406
+model_uuid: m-2bb8c467bf554046b6843e9d154fba84
+prompts: null
+run_id: 0e2aeb438201414590dfb79edcab2eeb
+saved_input_example_info:
+  artifact_path: input_example.json
+  pandas_orient: split
+  serving_input_path: serving_input_example.json
+  type: dataframe
+signature:
+  inputs: '[{"type": "long", "name": "age", "required": true}, {"type": "long", "name":
+    "tenure", "required": true}, {"type": "double", "name": "monthly_charges", "required":
+    true}, {"type": "string", "name": "gender", "required": true}]'
+  outputs: '[{"type": "long", "required": true}]'
+  params: null
+type_hint_from_example: false
+utc_time_created: '2026-12-24 10:40:26.218610'

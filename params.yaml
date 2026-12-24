@@ -1,0 +1,8 @@
+
+train:
+  n_trials: 30
+  test_size: 0.2
+  seed: 42
+
+gate:
+  min_auc: 0.75
